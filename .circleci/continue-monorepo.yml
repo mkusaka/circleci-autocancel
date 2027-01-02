@@ -20,7 +20,7 @@ parameters:
 executors:
   node:
     docker:
-      - image: cimg/node:26.13.1@sha256:1530b603ed546e61bc7e7f892a32c8fd67a34cde7067bb088442e072d0728077
+      - image: cimg/node:26.15.1@sha256:2c82624604da9cc0fc67ab744e913c72c15a7bd65ad2f1add6fa41ae272781da
 
 jobs:
   # Autocancel job - use development code
